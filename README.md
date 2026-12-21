@@ -13,9 +13,15 @@
 | **[find-skills](./find-skills/)** | 发现和安装开源 Agent Skills | `find a skill for X`、`is there a skill that can...` |
 | **[frontend-best-practices](./frontend-best-practices/)** | 前端编码最佳实践（事件监听、生命周期管理等） | `addEventListener`、`事件监听`、`内存泄漏`、`useEffect cleanup` |
 | **[git-branch](./git-branch/)** | Git 分支管理规范工作流 | `新建分支`、`推送分支`、`rebase master` |
+| **[long-doc-writing](./long-doc-writing/)** | 长 Markdown 文档写作规约（篇幅、结构、脱敏等） | `长文档`、`压缩文档`、`复盘文档`、`方法论` |
 | **[pagx](./pagx/)** | PAGX 文件生成与优化 | `create PAGX`、`optimize .pagx`、`pagx CLI` |
+| **[precise-rebase](./precise-rebase/)** | 精确控制的 rebase master 流程 | `precise-rebase`、`同步master`、`rebase master` |
 | **[preflight-mcp](./preflight-mcp/)** | 执行 MCP 任务前的轻量健康检查 | `MCP`、`设计落码`、`导出资源`、`preflight` |
 | **[ship](./ship/)** | 从建分支到推送与输出 MR/PR 的完整交付流程 | `ship`、`提交并推送`、`给我 MR 链接` |
+
+## 🔁 跨端使用（Codex / Cursor / Claude Code）
+
+个人协作规约、5 条流程指令、本仓库 skills、第三方 skills 以及 ardot `/team:*` 指令，可通过 [`portable/install.sh`](./portable/install.sh) 一键挂到 Codex / Cursor / Claude Code。安装与各端调用方式见 [`portable/README.md`](./portable/README.md)。
 
 ## 🚀 安装使用
 
@@ -58,9 +64,13 @@ codebuddy-skills/
 │   └── scripts/
 ├── git-branch/           # Git 分支管理
 │   └── SKILL.md
+├── long-doc-writing/     # 长文档写作规约
+│   └── SKILL.md
 ├── pagx/                 # PAGX 生成与优化
 │   ├── SKILL.md
 │   └── references/
+├── precise-rebase/       # 精确 rebase master
+│   └── SKILL.md
 ├── preflight-mcp/        # MCP 起手健康检查
 │   └── SKILL.md
 └── ship/                 # 完整交付流水线
